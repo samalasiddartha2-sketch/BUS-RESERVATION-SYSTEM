@@ -1,0 +1,104 @@
+🚀 QUICK START GUIDE - Bus Ticket Reservation System
+==================================================
+
+You only need: VS Code ✓ and MySQL ✓ (already installed)
+No XAMPP or other software required!
+
+Follow these steps to run the application:
+
+STEP 1: Open in VS Code
+------------------------
+1. Extract the 'bus-reservation' folder
+2. Open VS Code
+3. File → Open Folder → Select 'bus-reservation'
+
+
+STEP 2: Install Node.js Packages
+---------------------------------
+Open Terminal in VS Code (Ctrl + ~ or View → Terminal)
+Run this command:
+
+    npm install
+
+This installs Express, MySQL driver, and other dependencies.
+(This may take 1-2 minutes)
+
+
+STEP 3: Setup MySQL Database
+-----------------------------
+Make sure MySQL is running, then choose ONE option:
+
+Option A - Using MySQL Workbench:
+1. Open MySQL Workbench
+2. Connect to your local server
+3. Open the file: database/schema.sql
+4. Click Execute button (⚡ icon)
+
+Option B - Using Command Line:
+1. Open MySQL in VS Code Terminal:
+   
+   mysql -u root -p
+
+2. Enter your MySQL password
+3. Copy the entire contents of database/schema.sql
+4. Paste into MySQL and press Enter
+
+
+STEP 4: Configure Database Password
+------------------------------------
+1. In VS Code, rename file: .env.example → .env
+   (Right-click → Rename)
+
+2. Open .env file and change this line:
+
+    DB_PASSWORD=your_mysql_password
+
+   Replace "your_mysql_password" with your actual MySQL password
+   Example: DB_PASSWORD=mypass123
+
+
+STEP 5: Start the Application
+------------------------------
+In VS Code Terminal, run:
+
+    npm start
+
+You should see:
+    🚌 Bus Reservation System
+    Server running on http://localhost:3000
+    ✓ Database connected successfully
+
+
+STEP 6: Open in Browser
+------------------------
+Open your browser and go to:
+
+    http://localhost:3000
+
+
+THAT'S IT! 🎉
+=============
+
+The application is now running. You can:
+- Search for buses
+- Select seats
+- Make bookings
+- View and cancel bookings
+
+For detailed information, see README.md
+
+
+TROUBLESHOOTING
+===============
+
+Problem: Database connection failed
+Solution: Check MySQL is running and credentials in .env are correct
+
+Problem: Port 3000 in use
+Solution: Change PORT=3001 in .env file
+
+Problem: Cannot find module 'express'
+Solution: Run 'npm install' again
+
+---
+Need help? Check the full README.md file for detailed instructions.

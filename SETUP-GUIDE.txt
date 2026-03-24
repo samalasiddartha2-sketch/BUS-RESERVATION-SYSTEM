@@ -1,0 +1,127 @@
+═══════════════════════════════════════════════════════════
+  BUS RESERVATION SYSTEM - SETUP IN 6 EASY STEPS
+═══════════════════════════════════════════════════════════
+
+You have: VS Code ✓ + MySQL ✓
+No downloads needed! Just follow these steps:
+
+───────────────────────────────────────────────────────────
+STEP 1: OPEN PROJECT
+───────────────────────────────────────────────────────────
+1. Unzip bus-reservation folder
+2. Open VS Code
+3. File → Open Folder → Select "bus-reservation"
+
+───────────────────────────────────────────────────────────
+STEP 2: INSTALL PACKAGES
+───────────────────────────────────────────────────────────
+1. In VS Code: View → Terminal (or press Ctrl + ~)
+2. Type this command and press Enter:
+
+   npm install
+
+   (Wait 1-2 minutes for installation)
+
+───────────────────────────────────────────────────────────
+STEP 3: SETUP DATABASE
+───────────────────────────────────────────────────────────
+Choose ONE method:
+
+METHOD A - MySQL Workbench (Easier):
+  1. Open MySQL Workbench
+  2. Connect to Local instance
+  3. File → Open SQL Script
+  4. Navigate to: bus-reservation/database/schema.sql
+  5. Click Execute (⚡ lightning icon)
+  6. Done!
+
+METHOD B - Command Line:
+  1. In VS Code Terminal, type:
+     
+     mysql -u root -p
+     
+  2. Enter your MySQL password
+  3. Open file: database/schema.sql in VS Code
+  4. Copy ALL the text (Ctrl + A, then Ctrl + C)
+  5. Go back to Terminal
+  6. Paste (Right-click → Paste)
+  7. Press Enter
+  8. Type: exit
+
+───────────────────────────────────────────────────────────
+STEP 4: SET YOUR PASSWORD
+───────────────────────────────────────────────────────────
+1. In VS Code left panel, find file: .env.example
+2. Right-click → Rename → Change to: .env
+3. Double-click to open .env
+4. Find this line:
+   
+   DB_PASSWORD=your_mysql_password
+
+5. Replace "your_mysql_password" with your actual password
+   Example: DB_PASSWORD=admin123
+
+6. Save file (Ctrl + S)
+
+───────────────────────────────────────────────────────────
+STEP 5: START THE APP
+───────────────────────────────────────────────────────────
+In VS Code Terminal, type:
+
+   npm start
+
+You should see:
+   🚌 Bus Reservation System
+   Server running on http://localhost:3000
+   ✓ Database connected successfully
+
+───────────────────────────────────────────────────────────
+STEP 6: OPEN IN BROWSER
+───────────────────────────────────────────────────────────
+1. Open any browser (Chrome, Firefox, Edge)
+2. Go to: http://localhost:3000
+3. Start booking tickets!
+
+═══════════════════════════════════════════════════════════
+                    🎉 DONE! 🎉
+═══════════════════════════════════════════════════════════
+
+TRY THIS:
+- Click "Search Buses"
+- Select: Hyderabad → Bangalore
+- Pick today's date or tomorrow
+- Click "Search Buses"
+- Try booking a ticket!
+
+───────────────────────────────────────────────────────────
+TROUBLESHOOTING
+───────────────────────────────────────────────────────────
+
+❌ Problem: "npm: command not found"
+✓ Solution: Node.js not installed. Download from nodejs.org
+
+❌ Problem: "Database connection failed"
+✓ Solution: 
+   - Make sure MySQL is running
+   - Check password in .env file is correct
+   - MySQL username should be "root"
+
+❌ Problem: "Port 3000 already in use"
+✓ Solution: 
+   - Open .env file
+   - Change PORT=3000 to PORT=3001
+   - Restart app
+   - Use http://localhost:3001
+
+❌ Problem: Browser shows "Cannot GET /"
+✓ Solution: Server not running. Go back to Terminal and run: npm start
+
+───────────────────────────────────────────────────────────
+TO STOP THE SERVER
+───────────────────────────────────────────────────────────
+In VS Code Terminal, press: Ctrl + C
+
+───────────────────────────────────────────────────────────
+NEED MORE HELP?
+───────────────────────────────────────────────────────────
+Check README.md file for detailed documentation.
